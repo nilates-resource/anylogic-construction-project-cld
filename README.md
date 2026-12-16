@@ -4,8 +4,9 @@ A system dynamics causal loop model built in **AnyLogic** to analyze how workloa
 
 ## Repository Structure
 - `model/ConstructionProjectCLD.alp` — AnyLogic causal loop model file
-- `assets/cld-diagram.png` — Screenshot of the causal loop diagram (optional)
-- `README.md` — Model overview and feedback loop summary
+- `report/ComputerSimulation.docx` — Causal loop analysis report covering feedback loops, overtime trade-offs, hiring delays, and additional factors
+- `assets/cld-diagram.png` — Screenshot of the causal loop diagram
+- `README.md` — Project overview
 
 ## Diagram Preview
 ![Causal Loop Diagram](assets/cld-diagram.png)
